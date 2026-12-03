@@ -40,6 +40,7 @@ export default function Navbar({ activeView, onSelectView }) {
   const handleNav = (id) => {
     onSelectView(id);
     setSidebarOpen(false);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   return (

@@ -10,8 +10,8 @@
     font-family: var(--font-sans);
     background-color: #FFF9F0;
     color: #3B281E;
-    height: 100dvh;
-    overflow: hidden;
+    min-height: 100dvh;
+    overflow-x: clip;
   }
 }
 

@@ -4,7 +4,7 @@ export default function Footer({ onNavigate }) {
   return (
     <section className="animate-view w-full max-w-6xl mx-auto px-4 sm:px-8 h-full flex items-center justify-center py-4">
       <div className="w-full bg-[#F4E9D7] text-[#3B281E] rounded-3xl overflow-hidden border border-[#3B281E]/10 shadow-sm">
-        <div className="px-6 sm:px-10 py-8 sm:py-12 grid grid-cols-1 md:grid-cols-12 gap-8 border-b border-[#3B281E]/10 items-center">
+        <div className="px-6 sm:px-10 py-8 sm:py-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
           <div className="md:col-span-5 space-y-4">
             <span className="inline-block px-3 py-1 rounded-full bg-[#FFF9F0] text-[#C85A53] text-[10px] font-bold uppercase tracking-[0.18em]">
               Kunjungi Kami
@@ -62,13 +62,6 @@ export default function Footer({ onNavigate }) {
               </p>
             </div>
           </div>
-        </div>
-
-        <div className="px-6 sm:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#3B281E]/60">
-          <span>© 2026 Crumb &amp; Co. Bakery. All rights reserved.</span>
-          <span className="font-['Fraunces'] italic text-sm text-[#6D8C6B]">
-            Naturally leavened daily
-          </span>
         </div>
       </div>
     </section>
