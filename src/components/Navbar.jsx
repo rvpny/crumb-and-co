@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Menu, X, Package } from 'lucide-react';
 
 const LINKS = [
@@ -36,6 +36,14 @@ function WheatCroissantMark({ className = 'w-8 h-8' }) {
 
 export default function Navbar({ activeView, onSelectView }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const handleNav = (id) => {
     onSelectView(id);
@@ -45,8 +53,14 @@ export default function Navbar({ activeView, onSelectView }) {
 
   return (
     <>
-      <header className="shrink-0 z-40 px-4 sm:px-8 pt-3 sm:pt-4">
-        <div className="mx-auto max-w-7xl px-1 py-2.5 flex items-center justify-between bg-transparent">
+      <header className="sticky top-0 shrink-0 z-40 px-4 sm:px-8 pt-3 sm:pt-4">
+        <div
+          className={`mx-auto flex items-center justify-between rounded-full transition-all duration-300 ${
+            scrolled
+              ? 'max-w-5xl px-5 py-2.5 bg-[#FFF9F0]/75 backdrop-blur-md border border-[#3B281E]/15 shadow-md'
+              : 'max-w-7xl px-1 py-2.5 bg-transparent border border-transparent'
+          }`}
+        >
           {/* Left Logo */}
           <button
             onClick={() => handleNav('hero')}
