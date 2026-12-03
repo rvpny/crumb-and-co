@@ -46,18 +46,19 @@ export default function Hero({ onNavigate }) {
         {HERO_PILLS.map((pill, i) => (
           <div
             key={pill.id}
-            className={`group flex flex-col items-center ${
+            onClick={() => onNavigate('oven')}
+            className={`group flex flex-col items-center cursor-pointer ${
               i % 2 === 1 ? 'lg:mt-4' : ''
             }`}
           >
-            <div className="w-full h-28 sm:h-48 lg:h-56 rounded-full overflow-hidden border-4 border-[#F4E9D7] shadow-sm bg-[#F4E9D7]">
+            <div className="w-full h-28 sm:h-48 lg:h-56 rounded-full overflow-hidden border-4 border-[#F4E9D7] group-hover:border-[#C85A53]/55 shadow-sm group-hover:shadow-xl bg-[#F4E9D7] transition-all duration-500 group-hover:-translate-y-2">
               <img
                 src={pill.image}
                 alt={pill.label}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                className="w-full h-full object-cover group-hover:scale-105 group-hover:rotate-1 transition-transform duration-700"
               />
             </div>
-            <span className="mt-2 px-3 py-0.5 rounded-full bg-[#F4E9D7]/80 text-[11px] font-medium text-[#3B281E]">
+            <span className="mt-2.5 px-3.5 py-1 rounded-full bg-[#F4E9D7]/80 group-hover:bg-[#3B281E] text-[11px] font-medium text-[#3B281E] group-hover:text-[#FFF9F0] transition-colors duration-300">
               {pill.label}
             </span>
           </div>

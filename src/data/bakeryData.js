@@ -96,6 +96,7 @@ export const PASTRY_CHOICES = [
   {
     id: 'p1',
     name: 'Cultured Butter Croissant',
+    desc: '27 lapis renyah dengan mentega Normandia.',
     price: 34000,
     tag: 'Flaky Classic',
     color: 'bg-[#F4E9D7]',
@@ -105,6 +106,7 @@ export const PASTRY_CHOICES = [
   {
     id: 'p2',
     name: 'Pain au Chocolat',
+    desc: 'Isian dua batang cokelat hitam 70%.',
     price: 38000,
     tag: '70% Dark Choc',
     color: 'bg-[#EADBCB]',
@@ -114,6 +116,7 @@ export const PASTRY_CHOICES = [
   {
     id: 'p3',
     name: 'Pistachio Escargot',
+    desc: 'Pastry gulung isi krim praline pistachio.',
     price: 44000,
     tag: 'Nutty Crème',
     color: 'bg-[#E3ECD9]',
@@ -123,6 +126,7 @@ export const PASTRY_CHOICES = [
   {
     id: 'p4',
     name: 'Berry Almond Danish',
+    desc: 'Krim almond lembut dengan beri segar.',
     price: 42000,
     tag: 'Fresh Berry',
     color: 'bg-[#F5DFDD]',
@@ -132,6 +136,7 @@ export const PASTRY_CHOICES = [
   {
     id: 'p5',
     name: 'Kouign-Amann',
+    desc: 'Lapisan mentega & gula karamel krispi.',
     price: 36000,
     tag: 'Caramelized',
     color: 'bg-[#F4E9D7]',
@@ -141,6 +146,7 @@ export const PASTRY_CHOICES = [
   {
     id: 'p6',
     name: 'Matcha White Cruffin',
+    desc: 'Krim matcha Uji dengan cokelat putih.',
     price: 45000,
     tag: 'Uji Matcha',
     color: 'bg-[#E3ECD9]',

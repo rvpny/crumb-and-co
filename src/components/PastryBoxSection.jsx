@@ -63,7 +63,10 @@ export default function PastryBoxSection() {
                   <h3 className="font-['Fraunces'] text-xs sm:text-sm font-semibold text-[#3B281E] truncate">
                     {item.name}
                   </h3>
-                  <div className="text-[11px] font-bold text-[#C85A53]">
+                  <p className="text-[10px] sm:text-[11px] text-[#3B281E]/65 leading-snug line-clamp-2 mt-0.5">
+                    {item.desc}
+                  </p>
+                  <div className="text-[11px] font-bold text-[#C85A53] mt-0.5">
                     {formatRp(item.price)}
                   </div>
                 </div>
